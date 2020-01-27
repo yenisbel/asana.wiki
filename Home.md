@@ -1,5 +1,5 @@
-Asana Design Documents, AppAcademy Project
-- Asana Design Documents
+# Asana Design Documents
+
     * [MVP list](mvp.md "facts")
     * [Schema](schema.md "facts")
     * [Sample State](sample.md "facts")
