@@ -2,13 +2,9 @@
 
 - USERS
 
-
-
-
-first_name	
-last_name	
+full_name		
 email	
-role	
+	
 
 password_digest
 session_token	
