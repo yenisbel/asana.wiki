@@ -4,7 +4,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `primary_email`   | string    | not null, indexed, unique |        
+| `email`           | string    | not null, indexed, unique |        
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `full_name`       | string    | not null                  |
@@ -12,7 +12,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `work_email, unique: true`
++ index on `email, unique: true`
 + index on `session_token, unique: true`
   
 ### `projects`
