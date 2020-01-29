@@ -62,14 +62,14 @@
 + `responsible_id` references `users` 
 
 
-### `members`
+### `team_members`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
+| `member_id`       | integer   | not null, indexed, foreign key |
 | `team_id`         | integer   | not null, indexed, foreign key |
 
-+ `user_id` references `users`  
++ `member_id` references `users`  
 + `team_id` references `teams`
 + index on `[:team_id, :user_id]`
 
