@@ -2,7 +2,7 @@
 This solution is based on Asana clone, and allows the work management, organize and track tasks and teams.
 
 1. Auth
-  * User Auth and Demo
+  * User Auth
   * Sign in, sign up, logout
   * Hosting on Heroku
 
@@ -26,14 +26,13 @@ This solution is based on Asana clone, and allows the work management, organize 
   * Users can add other team members to projects
   
 5.Teams
-  * Users can add users to teams
-
+  * Users can create Team
+  * Users can add/delete members to Teams
+  * User can create/delete Projects into a Team
   * Users can view other users on their teams
 
 6.Comments
-  * Users can edit their comments
-
-  * User can create new comment
-
-  * User can delete comment
+  * Users can edit their tasks comments
+  * User can create new comment into a Task
+  * User can delete comment into a Task
 
