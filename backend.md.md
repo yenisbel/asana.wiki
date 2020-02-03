@@ -19,58 +19,59 @@
 
 `DELETE /api/session` - log out
 
-### **`projects`** 
-
-`GET /api/projects` - returns relevant project (filtered by user access)
-
-`GET /api/project/:id` - returns project
-
-`POST /api/project` - creates a project
-
-`PATCH /api/projects/:id` - edit a project
-
-`DELETE /api/projects/:id` - remove a project
-
-### **`tasks`** 
-
-`GET /api/tasks` - returns relevant tasks (filtered by user access)
-
-`GET /api/task/:id` - returns task
-
-`POST /api/task` - creates a task
-
-`PATCH /api/tasks/:id` - edit a task
-
-`DELETE /api/tasks/:id` - remove a task
-
 ### **`teams`** 
 
 `GET /api/teams` - returns relevant teams (filtered by user access)
 
-`GET /api/team/:id` - returns team
+`GET /api/teams/:id` - returns team
 
-`POST /api/team` - creates a team
+`POST /api/teams` - creates a team
 
-`PATCH /api/team/:id` - edit a team
+`PATCH /api/teams/:id` - edit a team
 
-`DELETE /api/team/:id` - remove a team
+`DELETE /api/teams/:id` - remove a team
+
+### **`projects`** 
+
+`GET /api/teams/:id/projects` - returns project (filtered by user teams)
+
+`GET /api/teams/:id/projects/:id` - returns project
+
+`POST /api/teams/:id/projects` - creates a project
+
+`PATCH /api/teams/:id/projects/:id` - edit a project
+
+`DELETE /api/teams/:id/projects/:id` - remove a project
 
 ### **`members`** 
 
-`GET /api/:teamId/members` - returns team members (filtered by user access)
+`GET /api/teams/:id/members` - returns team members 
 
-`GET /api/:teamId/members/:memberId` - returns a team member
+`GET /api/teams/:id/members/:id` - returns a team member
 
-`POST /api/:teamId/members` - adds a team member
+`POST /api/teams/:id/members` - adds a team member
 
-`DELETE /api/:teamId/members/:memberId` - remove a team member
+`DELETE /api/teams/:id/members/:id` - remove a team member
+
+### **`tasks`** 
+
+`GET /api/teams/:id/projects/:id/columns/:id/tasks` - returns tasks (filtered by user category )
+
+`GET /api/teams/:id/projects/:id/columns/:id/task/:id` - returns task
+
+`POST /api/teams/:id/projects/:id/columns/:id/task` - creates a task
+
+`PATCH /api/teams/:id/projects/:id/columns/:id/tasks/:id` - edit a task
+
+`DELETE /api/teams/:id/projects/:id/columns/:id/tasks/:id` - remove a task
+
 
 ### **`comments`** 
 
-`GET /api/tasks/:id/comments` - returns comments task related
+`GET /api/teams/:id/projects/:id/columns/:id/tasks/:id/comments` - returns comments task related
 
-`POST /api/task/:id/comment` - creates a comment
+`POST /api/teams/:id/projects/:id/columns/:id/tasks/:id/comment` - creates a comment
 
-`PATCH /api/tasks/:id/comments/:id` - edit a comment
+`PATCH /api/teams/:id/projects/:id/columns/:id/tasks/:id/comments/:id` - edit a comment
 
-`DELETE /api/tasks/:id/comments/:id` - remove a comment
+`DELETE /api/teams/:id/projects/:id/columns/:id/tasks/:id/comments/:id` - remove a comment
