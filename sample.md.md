@@ -6,57 +6,51 @@
     users: {
       1: {
         id: 1,
-        email: "email1@abc.com",
+        email: "test@abc.com",
         fullName: "Cindy Loop",
         photoUrl: "",
         teamIds: [1],
       },
       2: {
         id: 2,
-        email: "email2@abc.com",
-        fullName: "Henry Up",
+        email: "test1@abc.com",
+        fullName: "Louise Stev",
         photoUrl: "",
         teamIds: [2, 3],
       },
-      3: {
-        id: 3,
-        email: "email3@abc.com",
-        fullName: "Luna Stev",
-        photoUrl: null,
-        teamIds: [1, 3],
-      }
     },
     teams: {
       1: {
         id: 1,
         name: "Team1",
         description: "",
-        teamMemberIds: [1],
+        MemberIds: [1],
+        ProjectIds: [2,3]
       },
       2: {
         id: 2,
         name: "Team2",
         description: "",
-        teamMemberIds: [2],
+        MemberIds: [2],
+        ProjectIds: [1]
       },
       3: {
         id: 3,
         name: "Team3",
         description: "",
-        teamMemberIds: [2, 3],
+        MemberIds: [2, 3],
+        ProjectIds: [1],
       }
     },
     projects: {
       1: {
         id: 1,
-        name: "Project1",
-        ownerId: 2,    
+        name: "Project1",   
         teamId: 2,    
       },
       2: {
         id: 2,
         name: "Project2",
-        ownerId: 1,
         teamId: 1,
       }
     },
@@ -64,10 +58,10 @@
   ui: {
     loading: true/false
     modal: "login"/"signup",
-    navHeader: "project email"/"Home"/...,
+    navHeader: "Project name"/"Dashboard"/...,
   },
   errors: {
-    session: "The username/password is not correct. Did you forget your username/password?"
+    session: "The username/password combination is not correct.?"
   },
   session: { currentUserId: 1 }
 }
