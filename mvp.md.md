@@ -32,12 +32,7 @@ This solution is based on Asana clone, and allows the work management, organize 
   * User can edit/delete Task
   * Users can assign deadlines, category
 
-6.Comments
-  * Users can edit their tasks comments
-  * User can create new comment into a Task
-  * User can delete comment into a Task
-
-7. Profile
+6. Profile
   * User Profile, with basic info
 
 
