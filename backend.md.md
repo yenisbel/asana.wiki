@@ -64,14 +64,3 @@
 `PATCH /api/teams/:id/projects/:id/columns/:id/tasks/:id` - edit a task
 
 `DELETE /api/teams/:id/projects/:id/columns/:id/tasks/:id` - remove a task
-
-
-### **`comments`** 
-
-`GET /api/teams/:id/projects/:id/columns/:id/tasks/:id/comments` - returns comments task related
-
-`POST /api/teams/:id/projects/:id/columns/:id/tasks/:id/comment` - creates a comment
-
-`PATCH /api/teams/:id/projects/:id/columns/:id/tasks/:id/comments/:id` - edit a comment
-
-`DELETE /api/teams/:id/projects/:id/columns/:id/tasks/:id/comments/:id` - remove a comment
